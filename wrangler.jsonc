@@ -1,0 +1,17 @@
+{
+  // Cloudflare Workers 配置（Deploy to Cloudflare 一键部署按钮会自动创建 D1 并回填真实 database_id）
+  "name": "vocab-cards",
+  "main": "./worker.js",
+  "compatibility_date": "2026-12-29",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "vocab-cards-db",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ]
+}
